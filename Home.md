@@ -1,1 +1,1 @@
-Welcome to the mamu wiki!
+Welcome to Mamu's Wiki 
