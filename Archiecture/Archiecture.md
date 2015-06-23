@@ -1,1 +1,2 @@
-Welcome to Mamu's Wiki 
+#Mamu Archiecture
+-----
