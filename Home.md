@@ -1,7 +1,7 @@
 #Welcome to Mamu's Wiki 
 
-1. [Business](./Business/index)
-2. [Archiecture](./Archiecture/index)
-3. [Modules](./Modules/index)
-4. [Supports](./Supports/index)
-5. [Members](./Members/index) 
+1. [Business](./Business/Business)
+2. [Archiecture](./Archiecture/Archiecture)
+3. [Modules](./Modules/Modules)
+4. [Supports](./Supports/Supports)
+5. [Members](./Members/Members) 
