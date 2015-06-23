@@ -1,6 +1,6 @@
 #Welcome to Mamu's Wiki 
 
-1. Business
-2. Archiecture
-3. Modules
-4. Supports
+1. [Business]:./Business/Business.md
+2. [Archiecture]:./Business/Business.md
+3. [Modules]:./Business/Business.md
+4. [Supports]:./Business/Business.md
